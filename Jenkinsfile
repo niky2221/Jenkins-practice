@@ -9,9 +9,11 @@ pipeline {
         }
         stage('test') {
             steps {
-                script """
-                  echo "hello all"
-                  """
+                script {
+                    sh """
+                        echo "hello all"
+                    """
+                }
             }
         }
     }
