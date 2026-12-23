@@ -1,11 +1,11 @@
 pipeline {
     agent any 
 
-        stages {
-            stage ('build') {
-                steps {
-                    echo "hello Jenkins"
-                }
+    stages {
+        stage('build') {
+            steps {
+                echo "hello Jenkins"
             }
         }
+    }
 }
