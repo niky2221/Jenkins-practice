@@ -1,8 +1,8 @@
 pipeline {
-    agent any {}
+    agent any 
 
     stages {
-        stage('build') {
+        stage [ 'build' ] {
             steps {
                 echo "hello Jenkins"
             }
