@@ -7,5 +7,12 @@ pipeline {
                 echo "hello Jenkins"
             }
         }
+        stage('test') {
+            steps {
+                script """
+                  echo "hello all"
+                  """
+            }
+        }
     }
 }
