@@ -6,7 +6,7 @@ pipeline {
             steps {
                 echo "hello Jenkins"
             }
-        
+        }
         stage('test') {
             steps {
                 script{
