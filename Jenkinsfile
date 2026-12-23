@@ -12,7 +12,6 @@ pipeline {
                 script{
                   sh """
                     echo "hello all"
-                    echo asdd
                   """
                 }
             }
