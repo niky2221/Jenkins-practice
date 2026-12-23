@@ -16,5 +16,14 @@ pipeline {
                 }
             }
         }
+        stage('Test2') {
+            steps {
+                script{
+                 sh """
+                    echo "Hello, this is test"
+                 """
+                }
+            }
+        }
     }
 }
