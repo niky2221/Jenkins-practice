@@ -1,7 +1,7 @@
 pipeline {
     agent { label 'AGENT-1' }
 
-        stages {
+    stages {
         stage ('build') {
             steps {
                 echo "hello Jenkins"
@@ -10,18 +10,18 @@ pipeline {
         stage( 'test' ) {
             steps {
                 script{
-                  sh """
-                    echo "hello all"
-                  """
+                    sh """
+                        echo "hello all"
+                    """
                 }
             }
         }
         stage('Test2') {
             steps {
                 script{
-                 sh """
-                    echo "Hello, this is test"
-                 """
+                    sh """
+                        echo "Hello, this is test"
+                    """
                 }
             }
         }
